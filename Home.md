@@ -56,3 +56,9 @@
 
 使用“微信开发者工具” 导入项目，设置你小程序申请的appid打开项目。然后就可以用了
 
+## 4.文档
+
+这代码有没有文档呀？
+当然有啦，你已经下载了，在doc这个文件夹上，实在不知道，我就给链接出来咯(用github访问有点慢，所以还是给你gitee的链接吧)：
+
+### [https://gitee.com/gz-yami/mall4j/tree/master/doc](https://gitee.com/gz-yami/mall4j/tree/master/doc)
